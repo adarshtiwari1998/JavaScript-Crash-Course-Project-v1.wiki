@@ -31,9 +31,9 @@
 ***
 ### Node.js Code Practice:2
 > Run and Test your javascript code on outside of browsers by using node.js on command shell or poweshell both:
+
 `<script>`
 `//going to execute javascript code using node.js`
-
 `console.log("This is my file");`
 `var x=55;`
 `var y=65;`
