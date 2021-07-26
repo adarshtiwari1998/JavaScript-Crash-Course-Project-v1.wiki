@@ -11,21 +11,25 @@
 * "abc"
 * "abcdefgh"
 
- <!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->
+ `<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->`
 
 ### 2. How to creating a string
 > **Method are:** 
 * Using Literal
-<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->
+
+`<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->`
 
 * using String() constructor
-<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->
+
+`<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->`
 
 ### 3. Different ways of creating string like '', "", ``
-<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->
+
+`<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->`
 
 ### 4. String Interpolation Example
-<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->
+
+`<!-- 1.JAVASCRIPT CODE USED HERE, please check repo code -->`
 
 
 
