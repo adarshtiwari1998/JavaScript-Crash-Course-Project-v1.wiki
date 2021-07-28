@@ -3,9 +3,13 @@
 
 ### Type conversion /Type casting
 > Data(**)->variable(let a=5)
+
 > variables hold your data
+
 > variables jo data hold karega uska aik type hoga jisko hum data type bhi kehte hai.(data type)
+
 > what kind of data stored by variables is represented by data type
+
 > * Num
 > * string
 > * boolean
@@ -16,10 +20,15 @@
 
 ### Type Conversion has Three types
 > Automatic type conversion/ Implicit type conversion
+
 > Bhut baar operators and function voo automatically convert kar dete hai value ko sahi data type mai.
+
 > * Example: alert()function automatically (bydefault) convert kar deta hai value ko string me.
+
 > Bhut saare function() aisee hai jo automatically convert kar dete hai values ko shai datatype me.
+
 > Manually Type Conversion/ Explicit type conversion
+
 > Lekin bhut baar humko khud jaruat padti hai convert karne ki manually.
 
 
@@ -72,7 +81,9 @@ console.log(Number(true));  // 1`
 ### Important 
 >  string agar more than 1 character "xyz" ki ye too output hamesa true dega
 and agar 0 character "" hai too output hamesa false dega
+
 > and agar isme number hota =1; too ye true deta and agar = 0; hota too false deta
+
 > and agar isme negative value hota =-30; too ye true deta and agar = +30 ; hota too bhi true return karega
 
 
