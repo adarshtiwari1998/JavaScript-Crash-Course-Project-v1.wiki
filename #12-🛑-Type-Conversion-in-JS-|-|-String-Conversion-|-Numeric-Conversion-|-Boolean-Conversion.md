@@ -1,5 +1,5 @@
  *****************************Tutorial Start 🔥 ********************************
-# Type Conversion in JS | | String Conversion | Numeric Conversion | Boolean Conversion
+## Type Conversion in JS | | String Conversion | Numeric Conversion | Boolean Conversion
 
 ### Type conversion /Type casting
 > Data(**)->variable(let a=5)
